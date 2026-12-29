@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover.png" alt="Cover: a neural network built with spheres and rods" width="100%" />
+</p>
+
 # Neural Networks and Deep Learning
 
 This repository contains my solutions to the programming assignments of the Neural Networks and Deep Learning course of the University of Padova a.y. 2022/2023.
@@ -22,7 +26,7 @@ An example of model and classification results is shown below.
 </p>
 
 #### 5) Residual Networks for Image Classification
-We implement a ResNet model for image classification, the architecture is based on CNN, among with the combination of convolutional and identity blocks. The notebook is available at [ResNet](https://github.com/nicolezattarin/Neural-Networks-Deep-Learning/blob/main/src/ResNet.ipynb).
+We implement a ResNet model for image classification, the architecture is based on CNNs, along with the combination of convolutional and identity blocks. The notebook is available at [ResNet](https://github.com/nicolezattarin/Neural-Networks-Deep-Learning/blob/main/src/ResNet.ipynb).
 
 Example of the dataset and the model architecture is shown below.
 <p float="center">
@@ -38,10 +42,11 @@ the architecture consists of three different block types: *Inception blocks*, th
 <p align="center">
  <img src="imgs/Inceptionv4.png" width="400" />
 </p>
+
 The dataset is the same as in the previous exercise.
 
 #### 7) CNN autoencoder
-In [CNN_autoencoder](https://github.com/nicolezattarin/Neural-Networks-Deep-Learning/blob/main/src/CNNAutoencoder.ipynb) we implement a CNN autoencoder for image reconstruction and we test it on fashion MNIST dataset.
+We implement a CNN autoencoder for image reconstruction and test it on the Fashion MNIST dataset. The trained parameters are available in [params_CNNautoencoder](src/params_CNNautoencoder).
 The encoder structure follows:
 <p align="center">
  <img src="imgs/encoder.png" width="600" />
