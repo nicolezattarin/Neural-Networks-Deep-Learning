@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cover.png" alt="A pixelated boot and its reconstructions after one, two, five and ten training epochs" width="100%" />
+  <img src="assets/cover.png" alt="Cover: a neural network built with spheres and rods" width="100%" />
 </p>
 
 # Neural Networks and Deep Learning
